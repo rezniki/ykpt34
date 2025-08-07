@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/ykpt34/static/css/main.159597ab.css",
+    "main.js": "/ykpt34/static/js/main.bd10bdf9.js",
+    "static/js/453.de0b1044.chunk.js": "/ykpt34/static/js/453.de0b1044.chunk.js",
+    "static/media/spritesheet.svg": "/ykpt34/static/media/spritesheet.a4e0eb7ad904a4858361.svg",
+    "index.html": "/ykpt34/index.html",
+    "main.159597ab.css.map": "/ykpt34/static/css/main.159597ab.css.map",
+    "main.bd10bdf9.js.map": "/ykpt34/static/js/main.bd10bdf9.js.map",
+    "453.de0b1044.chunk.js.map": "/ykpt34/static/js/453.de0b1044.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.159597ab.css",
+    "static/js/main.bd10bdf9.js"
+  ]
+}
